@@ -1,0 +1,37 @@
+# Dependências
+node_modules/
+
+# Build
+.next/
+out/
+
+# Variáveis de ambiente
+.env*.local
+.env
+
+# Logs
+*.log
+
+# OS / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# v0 / Vercel artifacts
+__v0_*
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Claude Code / ferramentas locais
+.claude/
+skills-lock.json
+ecosystem.config.js
+
+# Build info TypeScript
+*.tsbuildinfo
+
+# Testes / artefatos locais
+scratchpad/
+.vercel
